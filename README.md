@@ -5,6 +5,7 @@
   + file .ino (file chính),
   + config.h (TOÀN BỘ
   thông số — sau này chốt BOM chỉ sửa số trong file này, không sửa file khác),
+  
   5 module:
   + truc_z (trục nâng hạ),
   + canh_tay (4 servo gắp),
