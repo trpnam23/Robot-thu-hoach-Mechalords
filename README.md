@@ -13,8 +13,8 @@
   + giao_pi (nói chuyện với Raspberry Pi(ĐIỀU KHIỂN 2 CAMERA NHẬN DIỆN HÌNH ẢNH),
   + chu_trinh (thứ tự các bước hái 1 trái).
   ⚠️ Không đổi tên thư mục/file — Arduino IDE cần đúng tên mới mở được.
-• test/ → bộ kiểm tra chạy trên máy tính, không liên quan robot, CHƯA CẦN MỞ.
-• README.md → ghi chú tóm tắt của bộ code.
+  • test/ → bộ kiểm tra chạy trên máy tính, không liên quan robot, CHƯA CẦN MỞ.
+  • README.md → ghi chú tóm tắt của bộ code.
 2) Hai file hướng dẫn:
 • Bat_dau_nhanh_Sau_giai_nen_lam_gi.PDF → ĐỌC ĐẦU TIÊN: giải nén xong làm gì TỪNG BƯỚC — mở code vào IDE,
   nạp lên board, gõ lệnh thử, sửa 3 lỗi hay gặp nhất.
